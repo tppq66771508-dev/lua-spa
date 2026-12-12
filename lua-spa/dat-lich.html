@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Đặt lịch | ANHSPA</title>
+<meta name="description" content="Đặt lịch trực tuyến tại ANHSPA – tư vấn miễn phí, xác nhận trong 15 phút. Hotline/Zalo 0889 716 262.">
+<link rel="icon" href="img/logo.jpg" type="image/jpeg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Be+Vietnam+Pro:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="booking">
+<main>
+  <section class="page-hero"><div class="container"><p class="crumbs"><a href="index.html">Trang chủ</a> / Đặt lịch</p><h1>Đặt lịch trực tuyến</h1><p>Để lại thông tin, ANHSPA sẽ gọi xác nhận trong vòng 15 phút (giờ làm việc).</p></div></section>
+  <section class="section"><div class="container booking-grid">
+    <div>
+      <h2>Giữ chỗ trong 30 giây</h2>
+      <ul class="checks">
+        <li>Tư vấn hoàn toàn miễn phí</li>
+        <li>Không cần thanh toán trước</li>
+        <li>Đổi/hủy miễn phí trước 4 tiếng</li>
+        <li>Thông tin được bảo mật tuyệt đối</li>
+        <li>Hotline/Zalo: <a href="tel:0889716262"><b>0889 716 262</b></a></li>
+        <li>Mở cửa 08:00 – 22:00 mỗi ngày</li>
+      </ul>
+    </div>
+    <form id="bookingForm" class="form" novalidate>
+      <div class="row">
+        <label>Cơ sở <select name="branch" required><option>Số 50A, ngõ 40 đường Chiến Thắng, Sóc Sơn, Hà Nội</option></select></label>
+        <label>Dịch vụ quan tâm <select name="service" id="serviceSelect" required><option value="">-- Chọn dịch vụ --</option></select></label>
+      </div>
+      <div class="row">
+        <label>Ngày mong muốn <input type="date" name="date" id="dateInput" required></label>
+        <label>Khung giờ <select name="time" required><option value="">-- Chọn giờ --</option><option>08:00 – 10:00</option><option>10:00 – 12:00</option><option>12:00 – 14:00</option><option>14:00 – 16:00</option><option>16:00 – 18:00</option><option>18:00 – 20:00</option><option>20:00 – 22:00</option></select></label>
+      </div>
+      <div class="row">
+        <label>Họ và tên <input type="text" name="name" placeholder="Nguyễn Thị A" required autocomplete="name"></label>
+        <label>Số điện thoại <input type="tel" name="phone" placeholder="09xx xxx xxx" required autocomplete="tel"></label>
+      </div>
+      <label>Ghi chú tình trạng da / sức khỏe <textarea name="note" rows="3" placeholder="VD: da nhạy cảm, đang mang thai, dị ứng..."></textarea></label>
+      <label class="check"><input type="checkbox" name="agree" required> Tôi đồng ý với <a href="chinh-sach.html?p=privacy" target="_blank">Chính sách bảo mật</a> và <a href="chinh-sach.html?p=booking" target="_blank">Chính sách đặt lịch</a>.</label>
+      <button class="btn btn-gold block" type="submit">XÁC NHẬN ĐẶT LỊCH</button>
+      <p class="form-msg" id="formMsg" role="status"></p>
+    </form>
+  </div></section>
+</main>
+<script src="js/policies.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>
